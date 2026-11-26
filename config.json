@@ -1,0 +1,46 @@
+{
+  "_comentario": "Archivo de configuración del sistema de atipicidades. Editar aquí sin tocar el código fuente.",
+
+  "_comentario_lema": "El 'lema_anio' se actualiza cada enero (Decreto Supremo de la PCM) y se sincroniza automáticamente con el encabezado de la plantilla al generar cada informe; ya no es necesario editar plantilla.docx a mano.",
+  "lema_anio": "Año de la Esperanza y el Fortalecimiento de la Democracia",
+
+  "unidad_ejecutora": {
+    "codigo": "UE002SST",
+    "area": "GC/OFM/EGC",
+    "nombre": "Unidad Ejecutora 002 Servicios de Saneamiento Tumbes"
+  },
+
+  "destinatario": {
+    "nombre": "Elmer Javier Alemán Vilela",
+    "cargo": "Jefe de la Oficina de Facturación y medición",
+    "entidad": "Unidad Ejecutora 002 Servicios de Saneamiento Tumbes"
+  },
+
+  "firmante": {
+    "nombre": "Ruperto Jesús Alfonso García Mendoza",
+    "cargo": "Especialista de Gestión Comercial"
+  },
+
+  "asignaciones_m3": {
+    "Doméstico":   { "m3": 15,  "abrev": "Dom"  },
+    "Comercial":   { "m3": 30,  "abrev": "Com"  },
+    "Social":      { "m3": 12,  "abrev": "Soc"  },
+    "Estatal":     { "m3": 33,  "abrev": "Est"  },
+    "Industrial":  { "m3": 100, "abrev": "Ind"  }
+  },
+
+  "normativa": {
+    "articulo": "92",
+    "numeral": "92.1",
+    "resolucion": "N° 058-2023-SUNASS-CD",
+    "max_meses_consecutivos": 2,
+    "ventana_historial_meses": 12
+  },
+
+  "app": {
+    "max_meses_evaluables": 6,
+    "titulo_ventana": "Evaluación de Atipicidades | Unidad Comercial",
+    "nombre_bd_maestra": "BASE_MAESTRA_ATIPICOS.xlsx",
+    "nombre_registro": "Registro_Informes_Generados.xlsx"
+  }
+}

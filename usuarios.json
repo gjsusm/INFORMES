@@ -1,0 +1,10 @@
+{
+  "admin": {
+    "hash": "0796b74fd9a19dbf7137b481b4788a6fee21b5773189c7164ebb37f231075dee",
+    "nombre_completo": "Administrador",
+    "rol": "admin",
+    "intentos_fallidos": 0,
+    "bloqueado_hasta": null,
+    "salt": "a3e8d69ab5d0fb21949096ab4bd57e9d"
+  }
+}
